@@ -11,7 +11,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="./assets/css/style.css?v=10" rel="stylesheet">
+    <link href="./assets/css/style.css?v=11" rel="stylesheet">
 <style>
 a.author:link { color: #000000; }
 a.author:visited { color: #000000; } 
@@ -37,6 +37,7 @@ a.author {
             <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="#aboutme">About me</a></li>
             <li class="nav-item"><a class="nav-link" href="#pubs">Publications</a></li>
+            <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
         <!-- 오른쪽 끝에 다크모드 토글 버튼 -->
@@ -67,6 +68,7 @@ a.author {
                     <div class="profile-interests-label">Research Interests</div>
                     <span class="interest-tag">Generative AI</span>
                     <span class="interest-tag">Audio-Video Generation</span>
+                    <span class="interest-tag">Audio-Video LLM</span>
                     <span class="interest-tag">World Model</span>
                 </div>
             </aside>
@@ -87,51 +89,31 @@ a.author {
 
                     <h3 class="resume-title">Education</h3>
                     <div class="resume-item">
-                        <h4>Korea Advanced Institute of Science and Technology (KAIST)</h4>
-                        <h5>Mar. 2022 - Current</h5>
-                        <p><em>M.S/Ph.D. in Electrical Engineering</em></p>
-                        <p>Advisor: <a class="plain-link" href="http://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a></p>
+                        <div class="resume-head"><h4>Korea Advanced Institute of Science and Technology (KAIST)</h4><span class="resume-date">Mar. 2022 – Present</span></div>
+                        <p class="resume-sub"><em>M.S./Ph.D. in Electrical Engineering</em> · Advisor: <a class="plain-link" href="http://mm.kaist.ac.kr/joon/" target="_blank" rel="noopener noreferrer">Joon Son Chung</a></p>
                     </div>
                     <div class="resume-item">
-                        <h4>KyungPook National University</h4>
-                        <h5>Mar. 2016 - Feb. 2022</h5>
-                        <p><em>B.S. in Electronics Engineering</em></p>
-                        <p>Advisor: Joonku Hahn</p>
+                        <div class="resume-head"><h4>Kyungpook National University</h4><span class="resume-date">Mar. 2016 – Feb. 2022</span></div>
+                        <p class="resume-sub"><em>B.S. in Electronics Engineering</em> · Advisor: Joonku Hahn</p>
                     </div>
 
                     <h3 class="resume-title">Experience</h3>
                     <div class="resume-item">
-                        <h4>Nanyang Technological University, Singapore</h4>
-                        <h5>Oct. 2026 - </h5>
-                        <p><em>Visiting Student</em></p>
-                        <p>Advisor: <a class="plain-link" href="https://jaehong31.github.io/" target="_blank" rel="noopener noreferrer">Jaehong Yoon</a></p>
+                        <div class="resume-head"><h4>Nanyang Technological University, Singapore</h4><span class="resume-date">Oct. 2026 – Present</span></div>
+                        <p class="resume-sub"><em>Visiting Student</em> · Advisor: <a class="plain-link" href="https://jaehong31.github.io/" target="_blank" rel="noopener noreferrer">Jaehong Yoon</a></p>
                     </div>
                     <div class="resume-item">
-                        <h4>Speech Recognition Lab, Seoul National University</h4>
-                        <h5>Jul. 2021 - Sep. 2021</h5>
-                        <p><em>Research Intern</em></p>
-                        <p>Advisor: Wonyong Sung</p>
+                        <div class="resume-head"><h4>Speech Recognition Lab, Seoul National University</h4><span class="resume-date">Jul. 2021 – Sep. 2021</span></div>
+                        <p class="resume-sub"><em>Research Intern</em> · Advisor: Wonyong Sung</p>
                     </div>
                     <div class="resume-item">
-                        <h4>Digital Holography Lab, Electronics and Telecommunications Research Institute (ETRI)</h4>
-                        <h5>Jun. 2020 - Sep. 2020</h5>
-                        <p><em>Research Intern</em></p>
+                        <div class="resume-head"><h4>Digital Holography Lab, ETRI</h4><span class="resume-date">Jun. 2020 – Sep. 2020</span></div>
+                        <p class="resume-sub"><em>Research Intern</em></p>
                     </div>
                     <div class="resume-item">
-                        <h4>304th Expeditionary Signal Battalion, 1st Signal Brigade, U.S. Army</h4>
-                        <h5>May 2018 - Jan. 2020</h5>
-                        <p><em>KATUSA (Korean Augmentation to the United States Army)</em></p>
+                        <div class="resume-head"><h4>304th Expeditionary Signal Battalion, U.S. Army</h4><span class="resume-date">May 2018 – Jan. 2020</span></div>
+                        <p class="resume-sub"><em>KATUSA (Korean Augmentation to the United States Army)</em></p>
                     </div>
-
-                    <h3 class="resume-title">Honors and Awards</h3>
-
-                    <div class="resume-item">
-                        <h5>2024</h5>
-                        <ul>
-                            <li>Outstanding Teaching Assistant (KAIST) </li>
-                        </ul>
-                    </div>
-
                     
                 </div>
             </div>
@@ -232,7 +214,7 @@ a.author {
 
                                 <!-- last box should not have border-bottom. -->
                                 <div class="col-md-9">
-                                    <b>VoiceDit: Text-Driven Voice Conversion with Self-Supervised Learning</b><br>
+                                    <b>VoiceDiT: Dual-Condition Diffusion Transformer for Environment-Aware Speech Synthesis</b><br>
                                     J. Jung<sup>*</sup>, J. Ahn<sup>*</sup>, C. Jung, T. D. Nguyen, Y. Jang, and J. S. Chung<br>
                                     ICASSP<br>
                                     <a href="https://arxiv.org/abs/2412.19259" class="btn btn-outline-primary btn-sm mt-2">Paper</a>
@@ -316,6 +298,20 @@ a.author {
                         </div>
                     </div>
                     (*: equally contributed)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= Honors Section ======= -->
+    <section class="resume" id="honors">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <h2 class="section-title">Honors and Awards</h2>
+                    <div class="resume-item">
+                        <div class="resume-head"><h4>Outstanding Teaching Assistant, KAIST</h4><span class="resume-date">2024</span></div>
+                    </div>
                 </div>
             </div>
         </div>
